@@ -1,4 +1,4 @@
-# Adaptive Diagonal Feedback and the Limits of Homomorphism Counts
+# How Degree Normalization Changes Homomorphism Expressivity in 1-WL
 
 ## Files
 
